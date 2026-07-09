@@ -1,0 +1,6 @@
+name: KLee GitHub Action Test
+description: Display a classic Hello World
+runs: 
+  using: node16
+  main: src/index.js
+  
